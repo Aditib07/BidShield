@@ -4,6 +4,13 @@ BidShield is an intelligent advertising traffic monitoring platform designed to 
 
 It combines event-stream processing, traffic anomaly detection, campaign budget monitoring, and AI-generated investigation explanations in a unified dashboard.
 
+
+## Live Demo
+
+- **Live Frontend:** https://bidshield-sigma.vercel.app/
+- **Backend API Documentation:** https://bidshield-backend-bc4s.onrender.com/docs
+- **GitHub Repository:** https://github.com/Aditib07/BidShield
+- 
 ## Key Features
 
 - **Ad Event Processing:** Processes simulated advertising impressions, clicks, and conversions.
