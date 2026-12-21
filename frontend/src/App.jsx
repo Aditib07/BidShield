@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://bidshield-backend-bc4s.onrender.com";
 
 function App() {
   const [events, setEvents] = useState([]);
