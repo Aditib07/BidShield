@@ -62,6 +62,7 @@ def get_events():
     finally:
         db.close()
 
+
 @app.get("/traffic-analysis")
 def traffic_analysis():
     db = SessionLocal()
@@ -73,7 +74,8 @@ def traffic_analysis():
             {
                 "event_type": event.event_type,
                 "user_id": event.user_id,
-                "ip_address": event.ip_address
+                "ip_address": event.ip_address,
+                "timestamp": event.timestamp.isoformat() if event.timestamp else None
             }
             for event in events
         ]
