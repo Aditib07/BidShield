@@ -1,0 +1,1002 @@
+[
+    {
+        "event_id": "539651b1-5f69-44ac-aee4-d62c79735a1e",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_37",
+        "ip_address": "192.168.1.228",
+        "timestamp": "2026-12-21T05:39:42.593380+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "073da01b-210f-40e8-b57f-3dcae897765e",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_95",
+        "ip_address": "192.168.1.238",
+        "timestamp": "2026-12-21T05:39:42.593475+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "c4be68e1-7ac8-414c-844b-7a94ae7faa75",
+        "campaign_id": "campaign_001",
+        "event_type": "conversion",
+        "user_id": "user_86",
+        "ip_address": "192.168.1.168",
+        "timestamp": "2026-12-21T05:39:42.593513+00:00",
+        "suspicious": false,
+        "cost": 0.0
+    },
+    {
+        "event_id": "8465acb8-eeaf-46ce-9247-05aa0afcd400",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_11",
+        "ip_address": "192.168.1.122",
+        "timestamp": "2026-12-21T05:39:42.593543+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "231c37a5-b085-43e8-be4b-02bf2eff165d",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_100",
+        "ip_address": "192.168.1.16",
+        "timestamp": "2026-12-21T05:39:42.593570+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "972f6bc6-7d8d-43d3-8584-d1caf86526d9",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_74",
+        "ip_address": "192.168.1.181",
+        "timestamp": "2026-12-21T05:39:42.593601+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "bd132898-78cc-4815-9e97-2e4ebd996c2f",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_83",
+        "ip_address": "192.168.1.174",
+        "timestamp": "2026-12-21T05:39:42.593626+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "862b83e8-f608-428c-a530-e66b85a67c52",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_89",
+        "ip_address": "192.168.1.70",
+        "timestamp": "2026-12-21T05:39:42.593654+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "2140d57d-0f08-4de9-ad63-ea5b0ddf676a",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_88",
+        "ip_address": "192.168.1.219",
+        "timestamp": "2026-12-21T05:39:42.593681+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "2d52714b-023e-45d9-b4a9-498324453baa",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_86",
+        "ip_address": "192.168.1.38",
+        "timestamp": "2026-12-21T05:39:42.593722+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "67ae8a3c-9f1f-40ff-9c35-9fa9d1dd2d4b",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_17",
+        "ip_address": "192.168.1.243",
+        "timestamp": "2026-12-21T05:39:42.593748+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "d1893988-3ebb-4095-b547-8375ab7b8474",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_95",
+        "ip_address": "192.168.1.51",
+        "timestamp": "2026-12-21T05:39:42.593773+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "9d9d3fc5-5af7-42b9-9903-c24be57a16a8",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_68",
+        "ip_address": "192.168.1.237",
+        "timestamp": "2026-12-21T05:39:42.593797+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "0b54f8f9-7c5e-4976-ad09-bc7795405c5a",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_87",
+        "ip_address": "192.168.1.37",
+        "timestamp": "2026-12-21T05:39:42.593822+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "1893d397-199f-4623-baf3-751ea3a97a92",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_37",
+        "ip_address": "192.168.1.227",
+        "timestamp": "2026-12-21T05:39:42.593847+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "f8a6a5d7-64a8-4e22-baca-c796eb2c9d8a",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_95",
+        "ip_address": "192.168.1.89",
+        "timestamp": "2026-12-21T05:39:42.593894+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "c682c58d-adda-4d28-9ea6-039d85cded1d",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_10",
+        "ip_address": "192.168.1.204",
+        "timestamp": "2026-12-21T05:39:42.593921+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "3aef3b8d-928a-46dd-9de6-22b247614dee",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_87",
+        "ip_address": "192.168.1.248",
+        "timestamp": "2026-12-21T05:39:42.593944+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "6b5f3d9d-0f67-40b4-a90c-72b9aaca5ac0",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_60",
+        "ip_address": "192.168.1.105",
+        "timestamp": "2026-12-21T05:39:42.593980+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "26dc6bbe-f261-4b00-bcc4-9ed23c551a9c",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_26",
+        "ip_address": "192.168.1.32",
+        "timestamp": "2026-12-21T05:39:42.594005+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "fd6e3401-ac1b-4b29-a4e2-77a4524d9e4f",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_21",
+        "ip_address": "192.168.1.128",
+        "timestamp": "2026-12-21T05:39:42.594029+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "bcb68122-fcdf-444d-a439-7ee8a7654110",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_19",
+        "ip_address": "192.168.1.191",
+        "timestamp": "2026-12-21T05:39:42.594053+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "b5033dab-a4ff-4440-908e-f8b1ddb0482f",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_16",
+        "ip_address": "192.168.1.180",
+        "timestamp": "2026-12-21T05:39:42.594077+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "f3e449ca-1282-4bb7-8b65-a37de949a15b",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_10",
+        "ip_address": "192.168.1.45",
+        "timestamp": "2026-12-21T05:39:42.594100+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "c1408379-a67c-44a5-aded-827f2256693f",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_81",
+        "ip_address": "192.168.1.196",
+        "timestamp": "2026-12-21T05:39:42.594123+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "16ba4791-7050-4f99-9f57-7d1ca5a5e4e4",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_83",
+        "ip_address": "192.168.1.138",
+        "timestamp": "2026-12-21T05:39:42.594146+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "3530c8c5-50d3-4a21-b88d-379a482ddcba",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_54",
+        "ip_address": "192.168.1.115",
+        "timestamp": "2026-12-21T05:39:42.594182+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "1edfbdfb-aea8-4a12-8460-59d37e8ae971",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_69",
+        "ip_address": "192.168.1.2",
+        "timestamp": "2026-12-21T05:39:42.594209+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "a647a493-77a3-422b-a550-1c90976327be",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_33",
+        "ip_address": "192.168.1.124",
+        "timestamp": "2026-12-21T05:39:42.594233+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "c36af0f2-07c7-49fe-b103-1affef128f1a",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_10",
+        "ip_address": "192.168.1.180",
+        "timestamp": "2026-12-21T05:39:42.594266+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "d286c9cd-ad32-4e44-b404-314bc2ad7639",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_89",
+        "ip_address": "192.168.1.37",
+        "timestamp": "2026-12-21T05:39:42.594290+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "a1bec954-da74-4c89-8592-71e07fdfd19b",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_43",
+        "ip_address": "192.168.1.234",
+        "timestamp": "2026-12-21T05:39:42.594314+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "719ac6d0-7269-46ac-9df0-52d53def25d7",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_88",
+        "ip_address": "192.168.1.6",
+        "timestamp": "2026-12-21T05:39:42.594339+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "c7fc89fe-316b-40fb-a623-9b9e33ddc6d4",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_65",
+        "ip_address": "192.168.1.117",
+        "timestamp": "2026-12-21T05:39:42.594363+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "058b0145-ecfa-41c8-95a7-6d18ed4fbe62",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_89",
+        "ip_address": "192.168.1.111",
+        "timestamp": "2026-12-21T05:39:42.594393+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "176d3bad-432f-4488-914e-fcddb20b1b91",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_11",
+        "ip_address": "192.168.1.29",
+        "timestamp": "2026-12-21T05:39:42.594416+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "8642d9f8-4101-44be-b30a-a9b2741ec725",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_91",
+        "ip_address": "192.168.1.131",
+        "timestamp": "2026-12-21T05:39:42.594438+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "31ce2a25-deef-497a-86ca-f6816380611f",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_72",
+        "ip_address": "192.168.1.52",
+        "timestamp": "2026-12-21T05:39:42.594470+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "42ce67c5-b596-436b-84db-90e57ec3d942",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_86",
+        "ip_address": "192.168.1.32",
+        "timestamp": "2026-12-21T05:39:42.594497+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "38063d28-a760-4b6a-b334-0d7bd10cc368",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_69",
+        "ip_address": "192.168.1.174",
+        "timestamp": "2026-12-21T05:39:42.594524+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "82c3ef5a-2089-4edd-937a-558b72ef088c",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_92",
+        "ip_address": "192.168.1.156",
+        "timestamp": "2026-12-21T05:39:42.594551+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "c77e87db-2c7d-465c-a0db-e9d31daee650",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_3",
+        "ip_address": "192.168.1.69",
+        "timestamp": "2026-12-21T05:39:42.594577+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "82446abb-a930-4a80-a8d3-312ba2c17b25",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_10",
+        "ip_address": "192.168.1.152",
+        "timestamp": "2026-12-21T05:39:42.594602+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "ade48bf4-a252-448b-aa79-39f8dd0efb34",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_4",
+        "ip_address": "192.168.1.129",
+        "timestamp": "2026-12-21T05:39:42.594630+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "0beb57e5-1efe-4ea3-8337-b6c8cbe8e87a",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_5",
+        "ip_address": "192.168.1.33",
+        "timestamp": "2026-12-21T05:39:42.594656+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "29f4e106-fcd1-4ab7-b3da-1a37f6489450",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_65",
+        "ip_address": "192.168.1.72",
+        "timestamp": "2026-12-21T05:39:42.594682+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "b2b9aa0d-4ba0-427f-ac35-26100476d76d",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_96",
+        "ip_address": "192.168.1.132",
+        "timestamp": "2026-12-21T05:39:42.594708+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "581ada48-72a6-4e83-8a08-65a626fa8b56",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_89",
+        "ip_address": "192.168.1.45",
+        "timestamp": "2026-12-21T05:39:42.594737+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "4269ef94-7664-4d9e-b8de-06b330ceb958",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_58",
+        "ip_address": "192.168.1.172",
+        "timestamp": "2026-12-21T05:39:42.594775+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "6bb6a8cb-f526-47fc-b3a2-80537103ffc9",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_67",
+        "ip_address": "192.168.1.250",
+        "timestamp": "2026-12-21T05:39:42.594800+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "175b7518-e046-49a2-ab10-cc3f15c1373a",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_23",
+        "ip_address": "192.168.1.204",
+        "timestamp": "2026-12-21T05:39:42.594828+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "af148e33-f204-4bb7-bd2b-78094386fd33",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_33",
+        "ip_address": "192.168.1.105",
+        "timestamp": "2026-12-21T05:39:42.594855+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "22f78540-db35-4a56-a108-f55c68245741",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_1",
+        "ip_address": "192.168.1.60",
+        "timestamp": "2026-12-21T05:39:42.594898+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "fcf2163c-4b80-4415-9137-28ebd525dd2d",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_39",
+        "ip_address": "192.168.1.240",
+        "timestamp": "2026-12-21T05:39:42.594928+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "42139441-3a93-433e-9fef-8ef43448b442",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_55",
+        "ip_address": "192.168.1.26",
+        "timestamp": "2026-12-21T05:39:42.594954+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "a6e0b0c7-e4cc-4ae1-8ae1-ae8cb5987e41",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_41",
+        "ip_address": "192.168.1.181",
+        "timestamp": "2026-12-21T05:39:42.594980+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "ff2d104b-67fe-43df-a207-61ef258260fe",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_85",
+        "ip_address": "192.168.1.130",
+        "timestamp": "2026-12-21T05:39:42.595007+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "85bc0c76-3ded-4d99-949b-39ea68b179aa",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_45",
+        "ip_address": "192.168.1.114",
+        "timestamp": "2026-12-21T05:39:42.595035+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "37bf1896-62bd-4fde-a3e6-b00b91832186",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_13",
+        "ip_address": "192.168.1.89",
+        "timestamp": "2026-12-21T05:39:42.595062+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "c8b56999-006d-4b7a-8c48-4234c9af0a6b",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_6",
+        "ip_address": "192.168.1.117",
+        "timestamp": "2026-12-21T05:39:42.595088+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "d93456bb-8e82-4aff-b4be-a5722aa51fe2",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_23",
+        "ip_address": "192.168.1.252",
+        "timestamp": "2026-12-21T05:39:42.595115+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "e4830ad6-6206-4f2c-b9ed-52095921ebea",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_55",
+        "ip_address": "192.168.1.32",
+        "timestamp": "2026-12-21T05:39:42.595141+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "187ba1ba-6c84-4351-b3b7-a2ec276f2493",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_27",
+        "ip_address": "192.168.1.23",
+        "timestamp": "2026-12-21T05:39:42.595167+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "6fb37d4a-d01d-4605-a227-fa720f9595cd",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_51",
+        "ip_address": "192.168.1.117",
+        "timestamp": "2026-12-21T05:39:42.595192+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "6c38f094-ed95-49f4-8d1a-530f18039f31",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_53",
+        "ip_address": "192.168.1.102",
+        "timestamp": "2026-12-21T05:39:42.595218+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "3ea0e99f-a2a2-4efc-bc05-f52249d42092",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_5",
+        "ip_address": "192.168.1.7",
+        "timestamp": "2026-12-21T05:39:42.595248+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "d690fd0e-e405-4b50-a657-1ea93110e734",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_49",
+        "ip_address": "192.168.1.38",
+        "timestamp": "2026-12-21T05:39:42.595275+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "b18e5611-7667-440c-ab95-c40697bf29b0",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_83",
+        "ip_address": "192.168.1.134",
+        "timestamp": "2026-12-21T05:39:42.595299+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "2076687a-9906-403b-a380-096c25f71d1e",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_16",
+        "ip_address": "192.168.1.148",
+        "timestamp": "2026-12-21T05:39:42.595332+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "801cbe93-d2de-424e-8bbd-d8f60e307ad2",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_34",
+        "ip_address": "192.168.1.83",
+        "timestamp": "2026-12-21T05:39:42.595356+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "3d77de40-f258-454e-b3ed-95fab034dece",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_4",
+        "ip_address": "192.168.1.71",
+        "timestamp": "2026-12-21T05:39:42.595379+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "c2e40fec-e096-4c83-a584-b167c409da15",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_80",
+        "ip_address": "192.168.1.94",
+        "timestamp": "2026-12-21T05:39:42.595404+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "7d510e49-0600-4008-a70d-508794f7a469",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_38",
+        "ip_address": "192.168.1.132",
+        "timestamp": "2026-12-21T05:39:42.595435+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "ebd6c58d-5057-4ec4-b1cf-ec4db0b2dfba",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_12",
+        "ip_address": "192.168.1.68",
+        "timestamp": "2026-12-21T05:39:42.595472+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "82406a85-1534-45a2-b27e-23ea747ebdbf",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_2",
+        "ip_address": "192.168.1.230",
+        "timestamp": "2026-12-21T05:39:42.595500+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "d123880a-46b2-4e4f-bbf4-f4a1fc0e270d",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_7",
+        "ip_address": "192.168.1.22",
+        "timestamp": "2026-12-21T05:39:42.595532+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "db39c4b2-9994-4e77-b32e-34f278ef99e8",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_21",
+        "ip_address": "192.168.1.96",
+        "timestamp": "2026-12-21T05:39:42.595565+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "881110d5-6e4a-4d50-8a81-b7e6bff89218",
+        "campaign_id": "campaign_001",
+        "event_type": "impression",
+        "user_id": "user_53",
+        "ip_address": "192.168.1.205",
+        "timestamp": "2026-12-21T05:39:42.595616+00:00",
+        "suspicious": false,
+        "cost": 0.002
+    },
+    {
+        "event_id": "b90c6da9-82a9-4a2e-a05b-c50b25c990e7",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_43",
+        "ip_address": "192.168.1.164",
+        "timestamp": "2026-12-21T05:39:42.595646+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "258849eb-86cd-4ef0-ad5f-318f1858f35b",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "user_79",
+        "ip_address": "192.168.1.49",
+        "timestamp": "2026-12-21T05:39:42.595670+00:00",
+        "suspicious": false,
+        "cost": 0.05
+    },
+    {
+        "event_id": "a8b597af-5afb-487f-88a4-869fd0fe4e65",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595691+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "f79c7e23-6687-4a5e-b07a-5718dd6ba33c",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595718+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "f12b92c1-207e-472e-b371-d29250f13872",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595741+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "e0603364-b2e6-40ec-9cc9-8eb9daf26a59",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595760+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "cd0b607d-f167-41e5-a256-f97f8f6c6412",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595774+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "bd2884c3-950d-44d7-9c1a-44eb9ef679b9",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595788+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "951aa4b6-8dd0-4a36-9af6-b1cb6c4b3296",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595803+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "40a6a3d7-9963-416f-b50d-0bbbf3231579",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595830+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "19b0bf41-5811-4e2f-a0c5-c5d796e0606f",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.595850+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "15ac3581-17e5-4445-b1af-9c8d2f373737",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.596858+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "945f018a-48f8-448a-b661-3c869d4a7dff",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.596912+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "586bd4ad-68eb-4e94-9e89-e01ac1e67668",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.596932+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "f0fe20d3-fe0b-4732-bb19-f259553c78c8",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.596948+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "941481df-406a-4023-b54f-5afad22c8bba",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597580+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "1a932e81-1615-47aa-9d35-267922eeee98",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597635+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "0c443b59-6279-4dd7-b86f-3f4b39b6c353",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597657+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "5517cfd2-6525-412a-a7be-678a0280d4d3",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597677+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "16f3f5ee-2e42-4402-8f10-c3eef9acd770",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597696+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "da0f3725-93f9-4df9-affb-8cc61d00a59c",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597736+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    },
+    {
+        "event_id": "d1e3b6e3-6830-4242-8bd9-4317fd55d7c6",
+        "campaign_id": "campaign_001",
+        "event_type": "click",
+        "user_id": "bot_user_001",
+        "ip_address": "192.168.1.100",
+        "timestamp": "2026-12-21T05:39:42.597754+00:00",
+        "suspicious": true,
+        "cost": 0.05
+    }
+]
